@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif:
+    "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times,
+    serif;
+  --font-brand: "Cormorant Garamond", ui-serif, Georgia, serif;
+
+  --color-primary-black: #0a0a0a;
+  --color-primary-gold: #d4af37;
+  --color-primary-gold-light: #f3e5ab;
+  --color-primary-gold-dark: #aa8b2c;
+  --color-primary-blue: #001f3f;
+  --color-primary-blue-light: #003366;
+  --color-primary-blue-dark: #000f21;
+}
+
+@layer base {
+  body {
+    @apply bg-primary-black text-white font-sans antialiased selection:bg-primary-gold selection:text-black;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
